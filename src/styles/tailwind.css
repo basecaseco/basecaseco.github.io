@@ -40,4 +40,11 @@
   --font-display--font-variation-settings: 'wdth' 125;
 
   --font-display-length: 2;
+
+  /* BaseCase Inc. Brand Colors */
+  --color-ocean: #16324F;
+  --color-baltic: #2A628F;
+  --color-space: #13293D;
+  --color-lobster: #EB5160;
+  --color-ivory: #F5F9E9;
 }

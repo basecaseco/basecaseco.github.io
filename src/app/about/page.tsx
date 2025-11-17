@@ -27,7 +27,7 @@ import { RootLayout } from '@/components/RootLayout'
 
 function Culture() {
   return (
-    <div className="mt-24 rounded-4xl bg-neutral-950 py-24 sm:mt-32 lg:mt-40 lg:py-32">
+    <div className="mt-24 rounded-4xl bg-space py-24 sm:mt-32 lg:mt-40 lg:py-32">
       <SectionIntro
         eyebrow="Our culture"
         title="Balance your passion with your passion for life."
@@ -197,24 +197,24 @@ export default async function About() {
         </p>
         <div className="mt-10 max-w-2xl space-y-6 text-base">
           <p>
-            Studio was started by three friends who noticed that developer
-            studios were charging clients double what an in-house team would
-            cost. Since the beginning, we have been committed to doing things
-            differently by charging triple instead.
+            BaseCase Inc. was founded with a vision to create exceptional digital
+            experiences through full-stack web and mobile development. We combine
+            technical expertise with creative problem-solving to deliver solutions
+            that drive real business results.
           </p>
           <p>
-            At Studio, we’re more than just colleagues — we’re a family. This
-            means we pay very little and expect people to work late. We want our
-            employees to bring their whole selves to work. In return, we just
-            ask that they keep themselves there until at least 6:30pm.
+            At BaseCase Inc., we're committed to building awesome apps that users
+            love and businesses rely on. Our team brings together diverse talents
+            in frontend, backend, mobile development, and design to tackle complex
+            challenges and deliver outstanding results.
           </p>
         </div>
       </PageIntro>
       <Container className="mt-16">
         <StatList>
-          <StatListItem value="35" label="Underpaid employees" />
-          <StatListItem value="52" label="Placated clients" />
-          <StatListItem value="$25M" label="Invoices billed" />
+          <StatListItem value="50+" label="Projects delivered" />
+          <StatListItem value="30+" label="Happy clients" />
+          <StatListItem value="10+" label="Team members" />
         </StatList>
       </Container>
 
